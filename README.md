@@ -1,5 +1,3 @@
-# test-3
-
 Небольшой фронтенд-проект на **React + TypeScript + Vite** (TailwindCSS).
 
 ## Быстрый старт
